@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向 Agent 的开源安全工程项目与候选项目。">
+  <title>OpenAgenticSecurity · 项目</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="alternate" hreflang="en" href="en.html">
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>OpenAgenticSecurity</a>
+    <nav aria-label="主导航">
+      <a href="#projects">公开项目</a>
+      <a href="#matrix">候选矩阵</a>
+      <a class="language" href="en.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main>
+    <section class="shell hero" aria-labelledby="intro">
+      <h1 id="intro">安全地构建 Agent。<br><em>安全地运行 Agent。</em></h1>
+      <p>面向 AI 辅助开发与自托管 Agent 的安全工程。</p>
+    </section>
+    <section class="shell public" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">公开项目</h2>
+      <div class="projects">
+      <article class="project">
+        <h3>agentic-sdlc</h3>
+        <p>面向编码 Agent 的工程护栏，涵盖独立技能、跨语言自审计和默认拒绝的 CI 检查。</p>
+        <div class="links">
+          <a class="primary" href="https://openagenticsecurity.github.io/agentic-sdlc/">项目文档</a>
+          <a href="https://github.com/OpenAgenticSecurity/agentic-sdlc">源代码</a>
+        </div>
+      </article>
+      <article class="project">
+        <h3>production-agent-patterns</h3>
+        <p>面向自托管 Agent 的实战指南，从真实故障出发，查找加固方案和验证方法。</p>
+        <div class="links">
+          <a class="primary" href="https://openagenticsecurity.github.io/production-agent-patterns/">项目文档</a>
+          <a href="https://github.com/OpenAgenticSecurity/production-agent-patterns">源代码</a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="candidate-area">
+      <div class="shell" id="matrix">
+        <h2>开源候选矩阵</h2>
+        <p class="note">按工程领域浏览候选项目。灰色条目暂无公开仓库入口。</p>
+        <div class="matrix">
+      <section class="matrix-group"><h3>开发与验证</h3><ul>
+        <li><strong>deps</strong><p>用 Rust 实现的架构边界、依赖与密钥检查。</p></li>
+        <li><strong>assurance-contracts</strong><p>用契约和验证检查表达交付所需的证据。</p></li>
+        <li><strong>sealed-data</strong><p>帮助 Agent 在隔离原始数据的前提下构建和验证数据管道。</p></li>
+      </ul></section>
+      <section class="matrix-group"><h3>运行时与隔离</h3><ul>
+        <li><strong>agent-runtime-guards</strong><p>封装不可信输出，并在运行时检查工具调用授权。</p></li>
+        <li><strong>agent-identity</strong><p>调用方签名身份、操作授权验签和凭据保管。</p></li>
+        <li><strong>mcp-guard</strong><p>加固 MCP 客户端的工具目录、连接与参数校验。</p></li>
+        <li><strong>halo-sandbox</strong><p>基于 OpenSandbox 的执行隔离 SDK 和镜像。</p></li>
+      </ul></section>
+      <section class="matrix-group"><h3>安全运营与参考</h3><ul>
+        <li><strong>Pulsar</strong><p>自托管安全运营平台，用于告警调查和案件处理。</p></li>
+        <li><strong>security-mcp-servers</strong><p>面向威胁情报、告警和工单等安全运营系统的 MCP 服务。</p></li>
+        <li><strong>security-architecture-handbook</strong><p>安全架构与 Agent 工程的参考手册。</p></li>
+        <li><strong>Change Docket</strong><p>以单项代码变更为单位记录需求、执行、验证、评审和交付，把编码任务推进到有验证证据的 Pull Request。</p></li>
+      </ul></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><a href="https://github.com/OpenAgenticSecurity">OpenAgenticSecurity on GitHub</a></footer>
+</body>
+</html>

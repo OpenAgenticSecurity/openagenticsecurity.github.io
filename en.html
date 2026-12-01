@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open-source security engineering for agents, with public and potential projects.">
+  <title>OpenAgenticSecurity · Projects</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="alternate" hreflang="zh-CN" href="./">
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="en.html"><span class="mark" aria-hidden="true"></span>OpenAgenticSecurity</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Public projects</a>
+      <a href="#matrix">Project matrix</a>
+      <a class="language" href="./" lang="zh-CN" hreflang="zh-CN">中文</a>
+    </nav>
+  </header>
+  <main>
+    <section class="shell hero" aria-labelledby="intro">
+      <h1 id="intro">Build agents securely.<br><em>Run agents securely.</em></h1>
+      <p>Security engineering for AI-assisted development and self-hosted agents.</p>
+    </section>
+    <section class="shell public" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Public projects</h2>
+      <div class="projects">
+      <article class="project">
+        <h3>agentic-sdlc</h3>
+        <p>Engineering guardrails for coding agents, with standalone skills, cross-language self-audits, and fail-closed CI.</p>
+        <div class="links">
+          <a class="primary" href="https://openagenticsecurity.github.io/agentic-sdlc/">Documentation</a>
+          <a href="https://github.com/OpenAgenticSecurity/agentic-sdlc">Source code</a>
+        </div>
+      </article>
+      <article class="project">
+        <h3>production-agent-patterns</h3>
+        <p>A field guide to self-hosted agents, organized around failure modes, hardening patterns, and verification checks.</p>
+        <div class="links">
+          <a class="primary" href="https://openagenticsecurity.github.io/production-agent-patterns/">Documentation</a>
+          <a href="https://github.com/OpenAgenticSecurity/production-agent-patterns">Source code</a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="candidate-area">
+      <div class="shell" id="matrix">
+        <h2>Potential open-source projects</h2>
+        <p class="note">Browse candidates by engineering area. Gray entries have no public repository link here.</p>
+        <div class="matrix">
+      <section class="matrix-group"><h3>Development &amp; assurance</h3><ul>
+        <li><strong>deps</strong><p>Rust checks for architecture boundaries, dependencies, and secrets.</p></li>
+        <li><strong>assurance-contracts</strong><p>Contracts and verification checks for delivery evidence.</p></li>
+        <li><strong>sealed-data</strong><p>Build and verify data pipelines while keeping raw data isolated.</p></li>
+      </ul></section>
+      <section class="matrix-group"><h3>Runtime &amp; isolation</h3><ul>
+        <li><strong>agent-runtime-guards</strong><p>Frame untrusted output and check authorization for tool calls.</p></li>
+        <li><strong>agent-identity</strong><p>Signed caller identity, action grant verification, and credential custody.</p></li>
+        <li><strong>mcp-guard</strong><p>Harden MCP client tool catalogs, connections, and argument validation.</p></li>
+        <li><strong>halo-sandbox</strong><p>Execution isolation SDK and images built on OpenSandbox.</p></li>
+      </ul></section>
+      <section class="matrix-group"><h3>Operations &amp; reference</h3><ul>
+        <li><strong>Pulsar</strong><p>A self-hosted security operations platform for alert investigation and case handling.</p></li>
+        <li><strong>security-mcp-servers</strong><p>MCP integrations for security operations, including threat intelligence, alerts, and ticketing.</p></li>
+        <li><strong>security-architecture-handbook</strong><p>A reference handbook for security architecture and agent engineering.</p></li>
+        <li><strong>Change Docket</strong><p>An Agentic SDLC orchestrator that takes coding tasks from request to verified pull request, keeping a traceable record of each change.</p></li>
+      </ul></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><a href="https://github.com/OpenAgenticSecurity">OpenAgenticSecurity on GitHub</a></footer>
+</body>
+</html>
